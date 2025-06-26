@@ -39,9 +39,5 @@ public class Lesson3 {
         int b = scanner.nextInt();
 
         System.out.println(a + b);
-
-
-
-
     }
 }
