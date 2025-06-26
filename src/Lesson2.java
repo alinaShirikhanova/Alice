@@ -27,19 +27,13 @@ public class Lesson2 {
 //        age = 13;
 //      объявление переменной
         byte age;
+//        System.out.println(age); // Ошибка
 //        инициализация перемнной
         age = 13;
 
-        System.out.println(age);
+//        System.out.println(age);
 
         byte b = 10;
-
-
-
-
-
-
-
 
         byte a;
         a = 4;
@@ -51,8 +45,5 @@ public class Lesson2 {
 //        int -2 млрд до 2 млрд
 //        long -9 квнт до 9 квнт
 //        С плавающей точкой
-
-
-
     }
 }
