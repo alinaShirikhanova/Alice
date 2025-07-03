@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Lesson4 {
     public static void main(String[] args) {
-//        Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
 //        int a = scanner.nextInt();
 //        System.out.println("Следующее число для числа " + a + " - " + (a + 1) + ".");
 //        System.out.println("Предыдущее число для числа " + a + " - " + (a - 1)+ ".");
