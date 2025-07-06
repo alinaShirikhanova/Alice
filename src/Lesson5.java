@@ -52,13 +52,13 @@ public class Lesson5 {
 //        System.out.println(a * n + b * n / 100);
 //        System.out.println(b * n % 100);
 
-//        float - 4 байта
-//        double - 8 байт
+//        float - 4 байта int
+//        double - 8 байт long
 
 //        float f = 1.234567891234567898787878978787878787878f;
 //        System.out.println(f);
-        double d = 1.1234567891234567891234567859689568596859685696859685986986989;
-        System.out.println(d);
+//        double d = 1.1234567891234567891234567859689568596859685696859685986986989;
+//        System.out.println(d);
 
 //        System.out.println(90.0);
 
