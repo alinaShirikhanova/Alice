@@ -59,5 +59,7 @@ public class Lesson6 {
 //        System.out.println(res);
         boolean res = x == 8;
         System.out.println(!res);
+        char f = 65;
+        System.out.println(f);
     }
 }
