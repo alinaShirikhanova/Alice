@@ -24,12 +24,18 @@ public class Lesson9 {
 //            Пользователь вводит число, вывести название сезона в зависимости от числа
 
         }
-        int f = scanner.nextInt();
-        switch (f) {
-            case 1 -> System.out.println("Зима");
-            case 2 -> System.out.println("Весна");
-            case 3 -> System.out.println("Лето");
-            case 4 -> System.out.println("Осень");
-        }
+//        int f = scanner.nextInt();
+//        switch (f) {
+//            case 1 -> System.out.println("Зима");
+//            case 2 -> System.out.println("Весна");
+//            case 3 -> System.out.println("Лето");
+//            case 4 -> System.out.println("Осень");
+//        }
+//        char c = scanner.nextLine().charAt(0);
+//        switch (c){
+//            case 'A' -> System.out.println("Хорошо");
+//        }
+
+
     }
 }
