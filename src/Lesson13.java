@@ -56,15 +56,15 @@ public class Lesson13 {
 // System.out.println(pow);
 // pow *= 2;
 // }
-        int n = 10;
-        while (n % 2 == 0) {
-            n /= 2;
-        }
-        if (n == 1) {
-            System.out.println("YES");
-        } else {
-            System.out.println("NO");
-        }
+//        int n = 10;
+//        while (n % 2 == 0) {
+//            n /= 2;
+//        }
+//        if (n == 1) {
+//            System.out.println("YES");
+//        } else {
+//            System.out.println("NO");
+//        }
 
 // до тех пор, пока число делится {
 // делим его на 2
