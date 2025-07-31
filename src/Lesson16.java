@@ -38,9 +38,11 @@ public class Lesson16 {
 //        }
         int n;
         do {
-             n = sc.nextInt();
+            n = sc.nextInt();
             System.out.println(n);
         } while (n != 0);
+
+        float f = sc.nextFloat();
 
 //        Вложенные циклы
 //        Распечатать 0 1 2 3 ... 23
