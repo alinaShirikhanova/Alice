@@ -24,23 +24,23 @@ public class Lesson20 {
 
 
 
-
-        int n = sc.nextInt();
-        int[] arr = new int[n];
-        for (int i = 0; i < arr.length; i++) {
-            arr[i] = sc.nextInt();
-        }
-
-        int k = sc.nextInt() % n;
-        int[] newArr = new int[n];
-
-        for (int i = 0; i < arr.length; i++) {
-            newArr[(i + k) % n] = arr[i];
-        }
-
-        for (int i = 0; i < n; i++) {
-            System.out.print(newArr[i] + " ");
-        }
+//
+//        int n = sc.nextInt();
+//        int[] arr = new int[n];
+//        for (int i = 0; i < arr.length; i++) {
+//            arr[i] = sc.nextInt();
+//        }
+//
+//        int k = sc.nextInt() % n;
+//        int[] newArr = new int[n];
+//
+//        for (int i = 0; i < arr.length; i++) {
+//            newArr[(i + k) % n] = arr[i];
+//        }
+//
+//        for (int i = 0; i < n; i++) {
+//            System.out.print(newArr[i] + " ");
+//        }
 
     }
 }
