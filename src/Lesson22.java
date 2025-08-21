@@ -25,10 +25,5 @@ public class Lesson22 {
                 arr[i][j] = sc.nextInt();
             }
         }
-
-
-
-
-
     }
 }
